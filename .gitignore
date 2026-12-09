@@ -3,3 +3,7 @@ venv/
 __pycache__/
 *.pyc
 .vscode/
+venv/
+.env
+__pycache__/
+*.pyc
